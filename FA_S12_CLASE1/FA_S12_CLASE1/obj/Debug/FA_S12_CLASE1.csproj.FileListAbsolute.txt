@@ -1,0 +1,7 @@
+C:\Users\UCF20413\Downloads\FA_S12_CLASE1\FA_S12_CLASE1\bin\Debug\FA_S12_CLASE1.exe.config
+C:\Users\UCF20413\Downloads\FA_S12_CLASE1\FA_S12_CLASE1\bin\Debug\FA_S12_CLASE1.exe
+C:\Users\UCF20413\Downloads\FA_S12_CLASE1\FA_S12_CLASE1\bin\Debug\FA_S12_CLASE1.pdb
+C:\Users\UCF20413\Downloads\FA_S12_CLASE1\FA_S12_CLASE1\obj\Debug\FA_S12_CLASE1.csproj.AssemblyReference.cache
+C:\Users\UCF20413\Downloads\FA_S12_CLASE1\FA_S12_CLASE1\obj\Debug\FA_S12_CLASE1.csproj.CoreCompileInputs.cache
+C:\Users\UCF20413\Downloads\FA_S12_CLASE1\FA_S12_CLASE1\obj\Debug\FA_S12_CLASE1.exe
+C:\Users\UCF20413\Downloads\FA_S12_CLASE1\FA_S12_CLASE1\obj\Debug\FA_S12_CLASE1.pdb
